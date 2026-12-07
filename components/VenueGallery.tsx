@@ -138,8 +138,10 @@ export default function VenueGallery() {
               onClick={() => setLightboxIndex(idx)}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 src={image.src}
-                alt={image.title}
+                alt={`${image.title} at The Grove at DeFoor Farm`}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">

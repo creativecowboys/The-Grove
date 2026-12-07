@@ -20,6 +20,8 @@ export default function Footer() {
         <div className="flex flex-col items-center text-center">
           {/* Logo */}
           <img
+            loading="lazy"
+            decoding="async"
             src="/images/grove/TheGroveLogoWhite-1024x183.png"
             alt="The Grove at DeFoor Farm"
             className="h-12 w-auto mb-8 opacity-90"
@@ -87,6 +89,8 @@ export default function Footer() {
               <span className="h-px w-6 bg-gold/40 group-hover:bg-gold/70 transition-colors duration-300" />
             </span>
             <img
+              loading="lazy"
+              decoding="async"
               src="/images/grove/creative-cowboys-white.png"
               alt="Creative Cowboys"
               className="h-12 w-auto opacity-90 group-hover:opacity-100 transition-opacity duration-300"

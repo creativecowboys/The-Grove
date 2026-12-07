@@ -52,8 +52,10 @@ export default function EventTypes() {
             >
               {/* Image */}
               <img
+                loading="lazy"
+                decoding="async"
                 src={event.img}
-                alt={event.title}
+                alt={`${event.title} at The Grove at DeFoor Farm`}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
 

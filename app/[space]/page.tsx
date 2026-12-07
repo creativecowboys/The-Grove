@@ -341,6 +341,8 @@ export default function SpacePage() {
                 <div className={`relative ${space.imageLeft ? "h-96 lg:h-[560px]" : "h-80"}`}>
                   {(sideImages || [space.sideImg || space.img]).map((src, i) => (
                     <img
+                      loading="lazy"
+                      decoding="async"
                       key={src}
                       src={src}
                       alt={`${space.name} Detail ${i + 1}`}
@@ -425,6 +427,8 @@ export default function SpacePage() {
                   className="relative overflow-hidden aspect-[4/3] bg-white border border-bark/10 shadow-sm cursor-pointer group"
                 >
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={imgUrl}
                     alt={`${space.name} Gallery Image ${idx + 1}`}
                     className={`w-full h-full object-cover ${

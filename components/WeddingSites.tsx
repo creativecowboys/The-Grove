@@ -84,8 +84,10 @@ export default function WeddingSites() {
                   <Link href={`/${site.slug}`}>
                     <div className="overflow-hidden cursor-pointer group">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={site.img}
-                        alt={site.name}
+                        alt={`${site.name} wedding ceremony site at The Grove at DeFoor Farm`}
                         className={`w-full h-[480px] object-cover ${site.position} transition-transform duration-500 group-hover:scale-105`}
                       />
                     </div>

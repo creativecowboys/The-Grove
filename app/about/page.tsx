@@ -59,6 +59,8 @@ export default function AboutPage() {
             <div className="my-16">
               <div className="relative h-80">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/images/grove/defoor-family-2026.jpg"
                   alt="The DeFoor family at The Grove"
                   className="w-full h-full object-cover shadow-md"
