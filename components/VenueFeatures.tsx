@@ -58,8 +58,10 @@ export default function VenueFeatures() {
                 <Link href={`/${feature.slug}`}>
                   <div className="overflow-hidden cursor-pointer group">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={feature.img}
-                      alt={feature.title}
+                      alt={`${feature.title} at The Grove at DeFoor Farm`}
                       className="w-full h-[420px] object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>

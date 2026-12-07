@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
 /**
  * The space page itself is a client component, so it can't export metadata —
@@ -59,12 +60,7 @@ export async function generateMetadata({
   const { space } = await params;
   const m = META[space];
   if (!m) return {};
-  return {
-    title: m.title,
-    description: m.description,
-    alternates: { canonical: `/${space}` },
-    openGraph: { title: m.title, description: m.description, url: `/${space}` },
-  };
+  return pageMetadata({ title: m.title, description: m.description, path: `/${space}` });
 }
 
 export default function SpaceLayout({ children }: { children: React.ReactNode }) {

@@ -54,6 +54,8 @@ export default function IntroSection() {
               style={{ width: "300px", height: "300px" }}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 src="/images/The-Grove-at-Defoor-Farms_2500-44.jpg"
                 alt="A couple at The Grove at DeFoor Farm"
                 className="w-full h-full object-cover object-center transition-transform duration-700 ease-in-out"

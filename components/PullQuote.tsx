@@ -9,6 +9,8 @@ export default function PullQuote() {
       {/* Full-bleed background image */}
       <div className="absolute inset-0">
         <img
+          loading="lazy"
+          decoding="async"
           src="/images/grove/The-Grove-at-Defoor-Farms_2500-50.jpg"
           alt="The Grove at DeFoor Farm"
           className="w-full h-full object-cover object-center"

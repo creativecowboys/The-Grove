@@ -50,8 +50,10 @@ export default function Amenities() {
                 <div>
                   <div className="h-64 overflow-hidden">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={item.img}
-                      alt={item.title}
+                      alt={`${item.title} at The Grove at DeFoor Farm`}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                   </div>
