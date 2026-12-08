@@ -16,7 +16,7 @@ export default function ContactPage() {
             Plan Your <em className="text-gold">Event</em>
           </h1>
           <p className="text-taupe max-w-md mx-auto text-sm leading-relaxed">
-            Have questions about pricing, availability, or want to schedule a walk-through? Send us a message!
+            Please fill out this form to inquire about pricing, availability, or to schedule a walk-through.
           </p>
           <div className="w-16 h-px bg-gold mx-auto mt-6" />
         </div>
