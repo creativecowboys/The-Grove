@@ -12,6 +12,18 @@ const quotes = [
   { text: "I didn't hear one bad comment about the place. Everyone was so happy.", author: "A Grove Bride" },
 ];
 
+// Notes from Grove couples and families, as sent to Christy (Dec 2026). Kept word for word.
+const notes = [
+  { text: "Everyone absolutely loved it! I truly appreciate you guys more than you know. Everyone has said that is the most beautiful venue and wedding they have ever been to ❤️", author: "Kayla N" },
+  { text: "Thank you again for being such a gracious host. I felt like I was an honored guest in your home. It was the best event and most beautiful day! Thank you again for all of your attention to detail.", author: "Karen L" },
+  { text: "I can’t begin to tell you just how many people have reached out to me by text or call to tell me that it was the best wedding they ever attended. They commented on the beauty of the venue, the love surrounding the kids and how personalized it was. The cowboy hats and cigar bar were the biggest hit of all along with the food and the band. A momma can’t be more happy than I am right now !", author: "Catherine H" },
+  { text: "Thank you again for such an amazing day! Everything was just perfect! 💕", author: "Amy F" },
+  { text: "Hi Christy! I just wanted to say thank you for everything from last night! It was an amazing night, your venue if absolutely beautiful and we were so lucky to be able to get married there❤️", author: "Emma W" },
+  { text: "Thank y’all for such a beautiful wedding. Y’all were so kind to us from beginning to end. We absolutely adore y’all and your venue. Thank y’all again! 🤍", author: "Kyler P" },
+  { text: "I just wanted to drop you a note to tell you thank you again for all your kindness on Lauren’s wedding day. It was absolutely beautiful and everyone commented to me about what a beautiful venue it was. Thank you again for all you did and for all your kindness, we definitely made the right decision by booking your venue!!!", author: "Linda" },
+  { text: "I wanted to tell you and Jimmy thank you so much for making this weekend so special! I got so many compliments about you and Jimmy and how nice everyone thought you guys were. My mom and dad went on and on about two being the nicest people. I appreciate everything.", author: "Kristy N" },
+];
+
 const videos = [
   { id: "Fky-TpVZhxM", title: "The Grove at DeFoor Farm Testimony" },
   { id: "PH4Htda5wPk", title: "The Huff's Dream Venue" },
@@ -83,6 +95,28 @@ export default function Testimonials() {
               />
             ))}
           </div>
+        </div>
+
+        {/* Notes from couples and families — every one shown in full */}
+        <div className="grid md:grid-cols-2 gap-6 lg:gap-8 mb-20">
+          {notes.map((note, idx) => (
+            <motion.figure
+              key={note.author}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: (idx % 2) * 0.15 }}
+              className="flex flex-col p-8 lg:p-10 ring-1 ring-white/10 bg-white/[0.04]"
+            >
+              <div className="text-gold font-serif text-5xl leading-none mb-2 opacity-40" aria-hidden="true">&quot;</div>
+              <blockquote className="font-serif text-lg lg:text-xl text-white/90 italic leading-relaxed flex-1">
+                {note.text}
+              </blockquote>
+              <figcaption className="text-gold tracking-[0.25em] text-xs font-bold uppercase mt-6">
+                — {note.author}
+              </figcaption>
+            </motion.figure>
+          ))}
         </div>
 
         {/* Videos */}
