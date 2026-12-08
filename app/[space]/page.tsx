@@ -155,7 +155,7 @@ const spacesData: Record<string, SpaceDetails> = {
     sidePosition: "object-center",
     aboutHeading: "About the Barn",
     imageLeft: true,
-    description: "The Barn offers 7,200 square feet of conditioned or open-air space overlooking the lake, with tables and chairs for up to 200 guests. The space also features a fireplace and TV.",
+    description: "Overlooking the serene lake, our reception space offers 7,200 square feet of timeless southern elegance, comfortably accommodating up to 200 guests. A stunning statement fireplace creates a warm and inviting atmosphere, while expansive glass doors open to seamlessly connect the refined indoor space with the natural beauty of the property.\n\nWith the flexibility of climate-controlled comfort or an open-air setting, The Grove provides an elegant backdrop for unforgettable celebrations in every season.",
   },
   "the-lake": {
     name: "The Lake",
@@ -306,9 +306,11 @@ export default function SpacePage() {
                   </p>
                 )}
                 <div className="w-12 h-px bg-gold mb-6" />
-                <p className="text-bark/85 leading-relaxed text-lg" style={{ textAlign: "justify" }}>
-                  {space.description}
-                </p>
+                {space.description.split("\n\n").map((para, i) => (
+                  <p key={i} className={`text-bark/85 leading-relaxed text-lg${i > 0 ? " mt-4" : ""}`} style={{ textAlign: "justify" }}>
+                    {para}
+                  </p>
+                ))}
               </div>
 
               {space.imageLeft && <div className="hidden lg:block">{inquiryCard}</div>}
