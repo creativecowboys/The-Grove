@@ -16,6 +16,7 @@ const navLinks = [
   { label: "Chapel", href: "/chapel" },
   { label: "The Barn", href: "/the-barn" },
   { label: "The Lake", href: "/the-lake" },
+  { label: "Packages & Pricing", href: "/packages-pricing" },
   { label: "Contact", href: "/contact" },
 ];
 

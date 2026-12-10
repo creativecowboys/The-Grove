@@ -9,6 +9,7 @@ import WeddingSites from "@/components/WeddingSites";
 import Amenities from "@/components/Amenities";
 import Testimonials from "@/components/Testimonials";
 import VideoPopup from "@/components/VideoPopup";
+import PackageTeaser from "@/components/PackageTeaser";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <IntroSection />
       <WeddingSites />
       <EventTypes />
+      <PackageTeaser />
       <PullQuote />
       <VenueFeatures />
       <Amenities />
