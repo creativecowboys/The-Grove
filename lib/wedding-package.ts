@@ -1,8 +1,9 @@
 // The Saturday wedding package, as written in the venue letter Christy sent
 // on Dec 9, 2026. Every line here is in that letter. The letter's price,
-// deposit and baker lines were blacked out by the venue, so the site shows
-// no figure for them: pricing is shared when a couple inquires. Change these
-// only from something the venue has put in writing.
+// deposit and baker lines were blacked out by the venue. On Dec 10, 2026
+// Christy asked (via Dave) for the starting price to be shown up front:
+// packages start at $8,500. Exact pricing is still shared on inquiry.
+// Change these only from something the venue has confirmed.
 
 export type PackageGroup = {
   title: string;
@@ -10,6 +11,9 @@ export type PackageGroup = {
 };
 
 export const PACKAGE_NAME = "Saturday Wedding Package";
+
+/** Starting price, per Christy via Dave, Dec 10, 2026. */
+export const PACKAGE_STARTING_PRICE = "$8,500";
 
 /** The three facts the teasers lead with. */
 export const PACKAGE_HIGHLIGHTS = [
@@ -63,7 +67,7 @@ export const PACKAGE_INCLUDES: PackageGroup[] = [
 export const PACKAGE_FAQ: { q: string; a: string }[] = [
   {
     q: "How much is the Saturday wedding package?",
-    a: "Please fill out our inquiry form to ask about current pricing and availability, or to schedule a walk-through.",
+    a: "Packages start at $8,500. Please fill out our inquiry form for exact pricing and availability, or to schedule a walk-through.",
   },
   {
     q: "What hours do we have the venue?",

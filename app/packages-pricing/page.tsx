@@ -4,6 +4,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
 import {
   PACKAGE_NAME,
+  PACKAGE_STARTING_PRICE,
   PACKAGE_HIGHLIGHTS,
   PACKAGE_INCLUDES,
   PACKAGE_FAQ,
@@ -39,6 +40,9 @@ export default function PackagesPricingPage() {
           <div className="w-16 h-px bg-gold-light mx-auto mt-6" />
           <p className="text-white/80 font-serif italic text-lg sm:text-xl mt-4">
             Everything included in the {PACKAGE_NAME}
+          </p>
+          <p className="mt-6 font-serif text-2xl sm:text-3xl font-bold text-white">
+            Packages start at {PACKAGE_STARTING_PRICE}
           </p>
         </div>
       </section>
@@ -76,7 +80,7 @@ export default function PackagesPricingPage() {
                   The Package
                 </p>
                 <h3 className="font-serif text-3xl text-bark font-bold mb-2">{PACKAGE_NAME}</h3>
-                <p className="font-script text-3xl text-gold mb-6">Pricing on inquiry</p>
+                <p className="font-script text-3xl text-gold mb-6">Starting at {PACKAGE_STARTING_PRICE}</p>
                 <dl className="grid grid-cols-3 gap-4 border-y border-bark/10 py-6 mb-6 text-center">
                   {PACKAGE_HIGHLIGHTS.map((h) => (
                     <div key={h.label}>
@@ -91,8 +95,8 @@ export default function PackagesPricingPage() {
                   ))}
                 </dl>
                 <p className="text-taupe text-sm leading-relaxed mb-6">
-                  Please fill out our inquiry form to ask about current pricing and availability,
-                  or to schedule a walk-through.
+                  Please fill out our inquiry form for exact pricing and availability, or to
+                  schedule a walk-through.
                 </p>
                 <Link
                   href="/contact"
