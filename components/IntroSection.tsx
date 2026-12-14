@@ -100,7 +100,7 @@ export default function IntroSection() {
                 About Us
               </Link>
               <a
-                href="https://www.youtube.com/watch?v=L3lOQTmOvv0"
+                href="/video/grove-spot-20261102.mp4"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center bg-gold text-white text-xs font-bold tracking-[0.2em] uppercase px-9 py-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-gold/30"

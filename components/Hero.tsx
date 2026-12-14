@@ -8,26 +8,19 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden -mt-[104px] md:-mt-[116px]">
-      {/* Background Video — Vimeo background embed */}
+      {/* Background Video — Jud's Grove spot, the same file as the homepage popup */}
       <div className="absolute inset-0 overflow-hidden">
-        <div
-          style={{
-            position: "absolute",
-            top: "50%",
-            left: "50%",
-            transform: "translate(-50%, -50%)",
-            width: "max(100%, 177.78vh)",
-            height: "max(56.25vw, 100%)",
-            pointerEvents: "none",
-          }}
-        >
-          <iframe
-            src="https://player.vimeo.com/video/1193747788?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1"
-            allow="autoplay; fullscreen"
-            style={{ width: "100%", height: "100%", border: "none" }}
-            title="Hero background video"
-          />
-        </div>
+        <video
+          className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+          src="/video/grove-spot-20261102.mp4"
+          poster="/video/grove-spot-poster-20261102.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
       </div>
 
