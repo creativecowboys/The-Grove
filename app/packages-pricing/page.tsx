@@ -5,6 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 import {
   PACKAGE_NAME,
   PACKAGE_STARTING_PRICE,
+  PACKAGE_DEPOSIT,
   PACKAGE_HIGHLIGHTS,
   PACKAGE_INCLUDES,
   PACKAGE_FAQ,
@@ -80,7 +81,8 @@ export default function PackagesPricingPage() {
                   The Package
                 </p>
                 <h3 className="font-serif text-3xl text-bark font-bold mb-2">{PACKAGE_NAME}</h3>
-                <p className="font-script text-3xl text-gold mb-6">Starting at {PACKAGE_STARTING_PRICE}</p>
+                <p className="font-script text-3xl text-gold mb-1">Starting at {PACKAGE_STARTING_PRICE}</p>
+                <p className="text-taupe text-sm tracking-widest uppercase mb-6">{PACKAGE_DEPOSIT} deposit</p>
                 <dl className="grid grid-cols-3 gap-4 border-y border-bark/10 py-6 mb-6 text-center">
                   {PACKAGE_HIGHLIGHTS.map((h) => (
                     <div key={h.label}>
