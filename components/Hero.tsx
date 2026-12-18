@@ -8,7 +8,7 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden -mt-[104px] md:-mt-[116px]">
-      {/* Background Video — Jud's Grove spot, the same file as the homepage popup */}
+      {/* Background Video — Jud's Grove spot */}
       <div className="absolute inset-0 overflow-hidden">
         <video
           className="absolute inset-0 w-full h-full object-cover pointer-events-none"
