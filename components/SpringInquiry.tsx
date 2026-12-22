@@ -35,7 +35,7 @@ export default function SpringInquiry({ pixelId }: { pixelId: string }) {
       if (!res.ok || body.ok !== true) throw new Error(typeof body.error === "string" ? body.error : "We couldn't submit your inquiry. Please try again or email our team.");
       // A filtered bot response intentionally looks like a success to the bot.
       // Count only leads actually accepted by the venue email or CRM.
-      trackSpringLead(pixelId, body.filtered !== true && (body.email === true || body.ghl === true));
+      try { trackSpringLead(pixelId, body.filtered !== true && (body.email === true || body.ghl === true)); } catch { /* Analytics must not make a delivered inquiry appear to fail. */ }
       setStatus("success");
     } catch(e) {
       setError(e instanceof Error ? e.message : "Please try again or email our team.");

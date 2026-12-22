@@ -38,7 +38,7 @@ export default function SpringWeddingPage() {
             <div className="flex gap-3"><Gift className="w-6 h-6 text-gold-dark shrink-0 mt-1" /><div><p className="font-serif text-[1.8rem] leading-none font-semibold">$400 credit</p><p className="text-sm mt-1">Toward a preferred vendor</p></div></div>
             <div className="flex gap-3"><Clock className="w-6 h-6 text-gold-dark shrink-0 mt-1" /><div><p className="font-serif text-[1.8rem] leading-none font-semibold">4 extra hours</p><p className="text-sm mt-1">Of Friday rental time for decorating</p></div></div>
           </div>
-          <p className="mt-3 text-sm text-bark/80">Choose one offer. New spring 2027 bookings only; offer valid through January 2027. Dates subject to availability.</p>
+          <p className="mt-3 text-sm text-bark/80">Choose one offer. Only a couple of spring dates remain. New bookings only; offer valid through January 2027, subject to availability.</p>
           <a href="#inquire" className="mt-7 inline-flex min-h-14 w-full sm:w-auto items-center justify-center gap-3 bg-[#795f3d] hover:bg-[#604a30] text-white px-8 py-4 text-sm font-bold tracking-[.12em] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Check dates &amp; request a tour <ArrowRight className="w-5 h-5" aria-hidden /></a>
         </div>
         <div className="relative aspect-[4/3] md:aspect-[4/5] overflow-hidden shadow-lg order-2 md:order-none">
@@ -64,7 +64,7 @@ export default function SpringWeddingPage() {
         </div>
         <blockquote className="max-w-3xl mx-auto mt-12 text-center font-serif italic text-2xl sm:text-3xl leading-snug text-gold-dark">&ldquo;One of the most memorable moments of our wedding was definitely the sunset over the lake.&rdquo;<footer className="font-sans not-italic text-xs mt-3 uppercase tracking-widest text-bark">A Grove Bride</footer></blockquote>
       </section>
-      <section id="inquire" className="scroll-mt-6 bg-white border-y border-gold/20">
+      <section className="bg-white border-y border-gold/20">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-[.8fr_1.2fr] gap-9 lg:gap-14 px-5 py-14 md:py-20">
           <div>
             <p className="text-gold-dark uppercase text-xs tracking-[.2em] font-bold">Let&apos;s plan your day</p>
@@ -74,7 +74,7 @@ export default function SpringWeddingPage() {
             <p className="mt-4 flex items-start gap-2 text-sm"><MapPin size={18} className="text-gold-dark shrink-0" aria-hidden />844 McBrayer Road, Temple, GA 30179</p>
             <p className="text-sm mt-2">Wedding packages start at $8,500. Ask our team for exact pricing and available dates.</p>
           </div>
-          <SpringInquiry pixelId={pixelId} />
+          <div id="inquire" className="scroll-mt-6"><SpringInquiry pixelId={pixelId} /></div>
         </div>
       </section>
       <footer className="max-w-6xl mx-auto px-5 py-9 text-center text-sm text-bark/80">
