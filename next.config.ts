@@ -40,7 +40,26 @@ const legacyRedirects = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return legacyRedirects.map((r) => ({ ...r, permanent: true }));
+    return [
+      // Route only the already-published Macie campaign to its dedicated page.
+      // Temporary redirects preserve all UTM and Meta click parameters.
+      {
+        source: "/contact",
+        has: [
+          { type: "query", key: "utm_campaign", value: "grove_spring_2027" },
+          { type: "query", key: "utm_content", value: "macie_v2" },
+        ],
+        destination: "/spring-wedding",
+        permanent: false,
+      },
+      {
+        source: "/contact",
+        has: [{ type: "query", key: "ad_id", value: "120257913522620492" }],
+        destination: "/spring-wedding",
+        permanent: false,
+      },
+      ...legacyRedirects.map((r) => ({ ...r, permanent: true })),
+    ];
   },
 };
 
