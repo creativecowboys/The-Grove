@@ -26,7 +26,7 @@ export default function SpringWeddingPage() {
           <Link href="/" aria-label="The Grove home">
             <Image src="/images/logo-dark.webp" alt="The Grove at DeFoor Farm" width={224} height={44} className="w-40 sm:w-52 h-auto" />
           </Link>
-          <a href="#inquire" className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-bark hover:text-gold-dark">Request a tour <ArrowRight size={16} aria-hidden /></a>
+          <a href="#inquire" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-[#795f3d] hover:bg-[#604a30] text-white px-3 sm:px-5 py-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Private tour <ArrowRight size={16} aria-hidden /></a>
         </div>
       </header>
       <section className="max-w-6xl mx-auto px-5 pt-8 pb-12 md:pt-14 md:pb-16 grid md:grid-cols-[1.05fr_0.95fr] gap-7 md:gap-14 items-center">
@@ -34,12 +34,13 @@ export default function SpringWeddingPage() {
           <p className="text-[#80623b] text-xs tracking-[.24em] uppercase font-bold flex items-center gap-2"><span className="h-px w-7 bg-gold" /> Temple, Georgia · Spring 2027</p>
           <h1 className="mt-5 font-serif text-[3rem] leading-[0.95] sm:text-[4.6rem] lg:text-[5.3rem] text-[#413b32]">Your forever <em className="block text-[#8b6d45]">starts here.</em></h1>
           <p className="mt-6 max-w-lg text-base md:text-lg leading-relaxed text-bark">Imagine saying &ldquo;I do&rdquo; beside the lake, beneath the trees, or in our open-air chapel. Book a spring 2027 wedding and choose a little extra to make your day your own.</p>
+          <a href="#inquire" className="mt-6 inline-flex min-h-14 w-full sm:w-auto items-center justify-center gap-3 bg-[#795f3d] hover:bg-[#604a30] text-white px-7 py-4 text-sm font-bold tracking-[.12em] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Schedule a private tour <ArrowRight className="w-5 h-5" aria-hidden /></a>
+          <p className="mt-2 text-sm text-bark/80">See the venue in person and check your date. No commitment required.</p>
           <div className="mt-7 border-y border-gold/45 py-5 grid sm:grid-cols-2 gap-4">
             <div className="flex gap-3"><Gift className="w-6 h-6 text-gold-dark shrink-0 mt-1" /><div><p className="font-serif text-[1.8rem] leading-none font-semibold">$400 credit</p><p className="text-sm mt-1">Toward a preferred vendor</p></div></div>
             <div className="flex gap-3"><Clock className="w-6 h-6 text-gold-dark shrink-0 mt-1" /><div><p className="font-serif text-[1.8rem] leading-none font-semibold">4 extra hours</p><p className="text-sm mt-1">Of Friday rental time for decorating</p></div></div>
           </div>
           <p className="mt-3 text-sm text-bark/80">Choose one offer. Only a couple of spring dates remain. New bookings only; offer valid through January 2027, subject to availability.</p>
-          <a href="#inquire" className="mt-7 inline-flex min-h-14 w-full sm:w-auto items-center justify-center gap-3 bg-[#795f3d] hover:bg-[#604a30] text-white px-8 py-4 text-sm font-bold tracking-[.12em] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Check dates &amp; request a tour <ArrowRight className="w-5 h-5" aria-hidden /></a>
         </div>
         <div className="relative aspect-[4/3] md:aspect-[4/5] overflow-hidden shadow-lg order-2 md:order-none">
           <Image src="/images/grove/wedding-couple-sunset.jpg" alt="A couple embraces in the golden fields at The Grove" fill preload sizes="(max-width: 767px) 100vw, 45vw" className="object-cover object-[center_60%]" />
@@ -63,6 +64,9 @@ export default function SpringWeddingPage() {
           {images.map((item) => <figure key={item.src} className="group"><div className="relative aspect-[5/4] overflow-hidden"><Image src={item.src} alt={item.alt} fill sizes="(max-width: 639px) 100vw, 33vw" className="object-cover" /></div><figcaption className="pt-3 text-center"><span className="font-serif text-2xl block">{item.label}</span><span className="text-sm text-bark/75">{item.detail}</span></figcaption></figure>)}
         </div>
         <blockquote className="max-w-3xl mx-auto mt-12 text-center font-serif italic text-2xl sm:text-3xl leading-snug text-gold-dark">&ldquo;One of the most memorable moments of our wedding was definitely the sunset over the lake.&rdquo;<footer className="font-sans not-italic text-xs mt-3 uppercase tracking-widest text-bark">A Grove Bride</footer></blockquote>
+        <div className="mt-9 text-center">
+          <a href="#inquire" className="inline-flex min-h-14 w-full sm:w-auto items-center justify-center gap-3 bg-[#795f3d] hover:bg-[#604a30] text-white px-7 py-4 text-sm font-bold tracking-[.12em] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Schedule a private tour <ArrowRight className="w-5 h-5" aria-hidden /></a>
+        </div>
       </section>
       <section className="bg-white border-y border-gold/20">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-[.8fr_1.2fr] gap-9 lg:gap-14 px-5 py-14 md:py-20">

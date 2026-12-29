@@ -46,3 +46,21 @@ export function getAttribution(): Attribution | null {
     return null;
   }
 }
+
+/* Spring campaign inquiries should carry the current tagged visit when present,
+   even if first-touch storage is unavailable or contains an older source.
+   Other forms continue to use first touch; this does not change stored data. */
+export function getSpringAttribution(): Attribution | null {
+  if (typeof window === "undefined") return null;
+  const params = new URLSearchParams(window.location.search);
+  const source = params.get("utm_source");
+  if (source) {
+    return {
+      utm_source: source,
+      utm_medium: params.get("utm_medium") || undefined,
+      utm_campaign: params.get("utm_campaign") || undefined,
+      landing: window.location.pathname,
+    };
+  }
+  return getAttribution();
+}

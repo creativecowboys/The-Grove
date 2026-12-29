@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { CheckCircle2, AlertCircle } from "lucide-react";
-import { getAttribution } from "@/lib/attribution";
+import { getSpringAttribution } from "@/lib/attribution";
 import { trackSpringLead } from "@/components/SpringPixel";
 
 const initial = {name:"",email:"",phone:"",brideName:"",groomName:"",preferredDate:"",guestCount:"",heardAbout:"",offer:"",message:"",website:""};
@@ -29,7 +29,7 @@ export default function SpringInquiry({ pixelId }: { pixelId: string }) {
     try {
       const res = await fetch("/api/inquiry",{
         method:"POST", headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({...fields, eventType:"wedding", companyName:"", message:details, attribution:getAttribution() || {landing:window.location.pathname}, elapsedMs:Date.now()-startedAt})
+        body:JSON.stringify({...fields, eventType:"wedding", companyName:"", message:details, attribution:getSpringAttribution() || {landing:window.location.pathname}, elapsedMs:Date.now()-startedAt})
       });
       const body = await res.json().catch(() => ({}));
       if (!res.ok || body.ok !== true) throw new Error(typeof body.error === "string" ? body.error : "We couldn't submit your inquiry. Please try again or email our team.");
