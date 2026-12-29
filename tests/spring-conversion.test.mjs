@@ -57,6 +57,11 @@ await (async()=>{
  assert.equal(await formTest({ok:false,error:'invalid'},false),0);
  assert.equal(await formTest({ok:true,email:false,ghl:false}),0);
  assert.ok(sources['app/spring-wedding/page.tsx'].includes('id="inquire"'));
+ assert.ok(sources['app/spring-wedding/page.tsx'].lastIndexOf('<SpringPixel pixelId={pixelId} />') > sources['app/spring-wedding/page.tsx'].lastIndexOf('<footer className='));
+ const settings=mod('components/SpringPixel.tsx',{}, {react:dummyReact,'react/jsx-runtime':jsx}).default({pixelId});
+ assert.equal(settings.type,'details');
+ assert.notEqual(settings.props.open,true);
+ assert.equal(settings.props.children[0].type,'summary');
  assert.equal((sources['app/spring-wedding/page.tsx'].match(/Schedule a private tour/g)||[]).length,2);
  console.log('PASS: TSX transpilation, two tour CTAs, attribution fallback/current UTM, simulated accepted / filtered / failed form submissions, consent/GPC/hostname gating and one Lead event with no form data.');
 })();

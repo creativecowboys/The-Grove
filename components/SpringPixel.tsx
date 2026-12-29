@@ -83,18 +83,16 @@ export default function SpringPixel({ pixelId }: { pixelId: string }) {
   }, [saved,pixelId]);
   if (!validId(pixelId)) return null;
   return (
-    <div className="max-w-6xl mx-auto px-5 pb-4 text-xs text-bark/90" aria-label="Advertising measurement preferences">
-      {saved === null ? (
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-bark/15 bg-cream rounded-sm px-4 py-3">
-          <p className="max-w-xl">Optional: allow Meta advertising measurement to help us understand ad visits and successful tour inquiries. Meta receives browser activity, not the details you enter in the inquiry form. Your choice does not affect your inquiry.</p>
-          <div className="flex flex-wrap gap-2 shrink-0">
-            <button type="button" onClick={() => choose("allow",pixelId)} className="px-4 py-2 text-white bg-[#795f3d] hover:bg-[#604a30] font-bold">Allow</button>
-            <button type="button" onClick={() => choose("decline",pixelId)} className="px-4 py-2 border border-bark/40 font-bold hover:bg-white">No thanks</button>
-          </div>
+    <details className="mt-4 max-w-md mx-auto text-xs text-bark/80" aria-label="Advertising measurement preferences">
+      <summary className="cursor-pointer w-fit mx-auto underline underline-offset-2 hover:text-gold-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#795f3d]">Advertising preferences</summary>
+      <div className="mt-3 rounded-sm border border-bark/15 bg-cream p-4 text-left space-y-3">
+        <p>Optional: allow Meta advertising measurement to help us understand ad visits and successful tour inquiries. Meta receives browser activity, not the details you enter in the inquiry form. Your choice does not affect your inquiry.</p>
+        <p role="status">Current preference: {saved === "allow" ? "On" : "Off"}</p>
+        <div className="flex flex-wrap gap-2">
+          <button type="button" aria-pressed={saved === "allow"} onClick={() => choose("allow",pixelId)} className="px-4 py-2 text-white bg-[#795f3d] hover:bg-[#604a30] font-bold">Allow</button>
+          <button type="button" aria-pressed={saved === "decline"} onClick={() => choose("decline",pixelId)} className="px-4 py-2 border border-bark/40 font-bold hover:bg-white">No thanks</button>
         </div>
-      ) : (
-        <button type="button" onClick={() => choose(saved === "allow" ? "decline" : "allow",pixelId)} className="underline underline-offset-2">Advertising measurement: {saved === "allow" ? "on (turn off)" : "off (turn on)"}</button>
-      )}
-    </div>
+      </div>
+    </details>
   );
 }

@@ -47,7 +47,6 @@ export default function SpringWeddingPage() {
           <span className="absolute left-4 bottom-4 bg-cream/95 py-2 px-4 text-[10px] tracking-[.17em] font-bold uppercase">The Grove at DeFoor Farm</span>
         </div>
       </section>
-      <SpringPixel pixelId={pixelId} />
       <div className="bg-[#403b33] text-cream">
         <div className="max-w-6xl mx-auto grid grid-cols-3 text-center divide-x divide-cream/15 px-3 py-6 sm:py-8">
           <div><CalendarHeart className="w-5 h-5 mx-auto mb-1 text-gold-light" aria-hidden /><p className="font-serif text-xl sm:text-3xl">4</p><p className="text-[10px] sm:text-xs uppercase tracking-wider text-cream/80">Ceremony sites</p></div>
@@ -85,6 +84,7 @@ export default function SpringWeddingPage() {
         <p className="font-serif text-2xl text-bark">The Grove at DeFoor Farm</p>
         <p className="mt-2">844 McBrayer Road · Temple, Georgia</p>
         <p className="mt-2"><a className="underline hover:text-gold-dark" href="mailto:info@thegroveatdefoorfarm.com">info@thegroveatdefoorfarm.com</a> · <Link href="/" className="underline hover:text-gold-dark">Explore the venue</Link></p>
+        <SpringPixel pixelId={pixelId} />
       </footer>
     </div>
   );
